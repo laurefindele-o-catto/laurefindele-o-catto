@@ -1,6 +1,6 @@
 # Hi there, I'm Epshita Jahan 👋
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue)
+![Profile views](https://komarev.com/ghpvc/?username=laurefindele-o-catto&color=blue)
 
 ---
 
@@ -78,9 +78,9 @@ A collection of basic machine learning algorithms and small datasets I explored 
 
 ## Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laurefindele-o-catto&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=laurefindele-o-catto&layout=compact)
 
 ---
 
